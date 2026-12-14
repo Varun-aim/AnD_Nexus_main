@@ -4,10 +4,10 @@
 
 A warm, premium coffee brand website following the uploaded brief. The hero section and top navigation come first, at the highest visual quality. Every other section in the brief then follows in the same design language.
 
-## Open inputs
+## Inputs
 
-- Reference image: the brief mentions one, but it has not been uploaded. Until it arrives, the hero composition follows the brief's written description (text left, tilted iced coffee glass with splash on the right). If it arrives, it guides the layout only; nothing from it is copied.
-- Brand name: the brief asks for an original brand and gives no name. The plan uses the placeholder name "Sorrel Coffee Co." with an original leaf-and-bean mark. Prices, opening hours, address, phone, menu items and testimonials will also be made-up placeholders, to be replaced with real ones.
+- Reference image: received. It guides the hero composition, mood and colour balance only. The glass, splash, beans, leaves and logo are created fresh; nothing from the image is embedded or copied.
+- Brand name: the brief asks for original branding, so the "ChillBrew" name and logo in the reference are not reused. The plan uses the placeholder name "Sorrel Coffee Co." with an original leaf-and-bean mark. Prices, opening hours, address, phone, menu items and testimonials will also be made-up placeholders, to be replaced with real ones.
 
 ## Look and feel
 
@@ -23,17 +23,25 @@ Navigation bar
 - Search icon, shopping cart icon with item count, "Order Now" button.
 - Slide-in menu on phones and tablets.
 
+Hero background, following the reference
+- Deep olive green field with soft leaf shadows falling across it.
+- A large warm cream wave sweeping up from the bottom right, behind the glass.
+- Blurred foreground leaves in the bottom left corner for depth.
+- Navigation sits transparently over the green, in ivory text with a caramel underline on the current page.
+
 Hero, left side
-- Small premium label above the headline.
-- Headline "Fresh. Cold. Crafted." with "Crafted" in caramel gold italic serif.
-- Short description, "Order Now" primary button, "Explore Menu" secondary button.
+- Outlined pill label with a small leaf icon: "Premium Cold Brew".
+- Headline "Fresh. Cold. Crafted." in ivory serif, with "Crafted." on its own line in caramel gold italic serif.
+- Short description in ivory.
+- "Order Now" as a filled caramel pill button with an arrow, "Explore Menu" as an outlined ivory pill button.
 
 Hero, right side, built from separate layers
-- Tilted iced coffee glass with milk swirl, ice cubes and condensation.
-- Coffee splash above the glass.
-- Individual roasted coffee beans.
-- Coffee plant leaves behind and around the glass.
-- Soft ground shadow.
+- Tilted iced coffee cup with milk swirl, ice cubes and condensation, resting on a pale natural stone slab.
+- Coffee splash bursting from the top of the cup, with scattered droplets.
+- Individual roasted coffee beans floating around the cup, plus a few resting on the stone.
+- Coffee plant leaves with small white blossoms behind the cup.
+- A round caramel "New Seasonal Blend" seal beside the cup, linking to the seasonal specials.
+- Soft shadows under the cup and stone.
 
 Hero motion
 - Headline words appear one after another on load.
@@ -46,16 +54,19 @@ Hero motion
 - Visitors who prefer reduced motion see a still, fully composed hero.
 
 ```text
-+----------------------------------------------------------+
-| Logo   Home  Menu  Our Blends  About  Contact  [S][C] Order |
-+----------------------------------------------------------+
-|  small label                         leaves               |
-|  Fresh. Cold.                    splash   bean            |
-|  Crafted.                      [ tilted glass ]   bean    |
-|  description                     bean   shadow            |
-|  [Order Now] [Explore Menu]                               |
-+----------------------------------------------------------+
++------------------------------------------------------------+
+| Logo    Home  Menu  Our Blends  About  Contact   [S][C] Order |
+|  (olive green)                         bean    splash        |
+|  ( Premium Cold Brew )              bean  [ice]      (seal)  |
+|  Fresh. Cold.                        [ tilted cup ]   bean   |
+|  Crafted.                     ____ leaves      leaves+flower |
+|  description              ___/   beans [ stone slab ]        |
+|  [Order Now ->] [Explore Menu] /        (cream wave)         |
+| blurred leaves ______________/                               |
++------------------------------------------------------------+
 ```
+
+On phones the text stacks above the cup, and the cream wave moves beneath it.
 
 ## Step 2: Rest of the site
 
@@ -94,7 +105,7 @@ As the brief asks, no backend is built in this phase:
 - Stack: the project runs on TanStack Start (React, TypeScript, Vite, Tailwind CSS v4) with TanStack Router. This covers the brief's React + TypeScript + Vite + Tailwind requirement; routing uses the project's router rather than another one.
 - Design tokens: the six brand colours, shadows, dotted texture and font families defined as semantic tokens in `src/styles.css`; components use tokens only. Fonts loaded through `<link>` in the root head.
 - Animation: GSAP (with ScrollTrigger) for the hero timeline, parallax and scroll transitions; Motion (Framer Motion) for hover and small interactions. Both run client-side only, behind hydration-safe guards.
-- Hero imagery: original, generated photoreal cut-outs with transparent backgrounds (glass, splash, several beans, leaves), stored as CDN assets and composed as independent layers. This gives more realistic liquid, ice and condensation than a live 3D scene and keeps the page fast on phones. Three.js / React Three Fiber is not added unless a later section needs genuine 3D; the layered images also serve as the static fallback.
+- Hero imagery: original, generated photoreal cut-outs with transparent backgrounds (cup, splash, several beans, leaves with blossoms, stone slab); the cream wave, leaf shadows and seal are drawn in code, stored as CDN assets and composed as independent layers. This gives more realistic liquid, ice and condensation than a live 3D scene and keeps the page fast on phones. Three.js / React Three Fiber is not added unless a later section needs genuine 3D; the layered images also serve as the static fallback.
 - Performance: hero glass loads at high priority; all other images and below-the-fold animation load lazily; fixed image dimensions to prevent layout jumps; no horizontal overflow; `prefers-reduced-motion` respected everywhere.
 - Structure: modular components under `src/components` (navigation, hero, product card, cart drawer, assistant, footer, section blocks). Menu, product, testimonial and opening-hours content in typed data modules, and cart, booking and assistant logic behind small service interfaces, so a future external API (NestJS, Python AI service, payments) can replace the mock implementations without touching the UI.
 - Routes: `/` (home), `/menu`, `/blends`, `/about`, `/contact`, each with its own title and description. Logo doubles as the favicon.
