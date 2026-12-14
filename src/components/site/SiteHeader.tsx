@@ -48,7 +48,7 @@ export function SiteHeader() {
         Skip to content
       </a>
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:px-8 lg:grid-cols-[auto_minmax(0,1fr)_auto]">
-        <Link to="/" aria-label="Sorrel Coffee Co. home" className="justify-self-start rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-caramel">
+        <Link to="/" aria-label="A&D Coffee Co. home" className="justify-self-start rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-caramel">
           <Logo />
         </Link>
 

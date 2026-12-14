@@ -8,12 +8,12 @@ import { CONTACT, OPENING_HOURS } from "@/data/site";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact and table booking | Sorrel Coffee Co." },
+      { title: "Contact and table booking | A&D Coffee Co." },
       {
         name: "description",
-        content: "Find Sorrel Coffee Co., see our opening hours and ask for a table.",
+        content: "Find A&D Coffee Co., see our opening hours and ask for a table.",
       },
-      { property: "og:title", content: "Contact and table booking | Sorrel Coffee Co." },
+      { property: "og:title", content: "Contact and table booking | A&D Coffee Co." },
       {
         property: "og:description",
         content: "Find us, see our opening hours and ask for a table.",

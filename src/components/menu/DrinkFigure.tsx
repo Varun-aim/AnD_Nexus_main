@@ -23,7 +23,7 @@ export function DrinkFigure({
       <div className="relative overflow-hidden rounded-t-[999px] rounded-b-2xl bg-stone shadow-soft">
         <img
           src={item.image}
-          alt={`${item.name} served at Sorrel Coffee Co.`}
+          alt={`${item.name} served at A&D Coffee Co.`}
           width={880}
           height={1100}
           loading="lazy"

@@ -15,12 +15,12 @@ export const Route = createFileRoute("/menu")({
   validateSearch: menuSearchSchema,
   head: () => ({
     meta: [
-      { title: "Menu | Sorrel Coffee Co." },
+      { title: "Menu | A&D Coffee Co." },
       {
         name: "description",
         content: "Cold brew, iced espresso, hot coffee and seasonal specials. Browse the menu and build your order.",
       },
-      { property: "og:title", content: "Menu | Sorrel Coffee Co." },
+      { property: "og:title", content: "Menu | A&D Coffee Co." },
       {
         property: "og:description",
         content: "Cold brew, iced espresso, hot coffee and seasonal specials.",

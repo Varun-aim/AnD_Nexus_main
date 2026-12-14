@@ -1,8 +1,8 @@
 /* Everything in this file is placeholder content until the real details are supplied. */
 
 export const BRAND = {
-  name: "Sorrel Coffee Co.",
-  shortName: "Sorrel",
+  name: "A&D Coffee Co.",
+  shortName: "A&D",
   tagline: "Cold coffee, crafted slowly.",
 };
 

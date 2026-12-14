@@ -16,13 +16,13 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sorrel Coffee Co. | Fresh. Cold. Crafted." },
+      { title: "A&D Coffee Co. | Fresh. Cold. Crafted." },
       {
         name: "description",
         content:
           "Small-batch cold brew steeped for eighteen hours and poured over clear ice. Order ahead or visit us in Indiranagar.",
       },
-      { property: "og:title", content: "Sorrel Coffee Co. | Fresh. Cold. Crafted." },
+      { property: "og:title", content: "A&D Coffee Co. | Fresh. Cold. Crafted." },
       {
         property: "og:description",
         content: "Small-batch cold brew steeped for eighteen hours and poured over clear ice.",

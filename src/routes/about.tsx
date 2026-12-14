@@ -10,12 +10,12 @@ import { BREWING_STEPS } from "@/data/site";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us | Sorrel Coffee Co." },
+      { title: "About Us | A&D Coffee Co." },
       {
         name: "description",
         content: "A small cold brew bar built on patience: carefully sourced beans, an eighteen-hour steep and a calm room to drink it in.",
       },
-      { property: "og:title", content: "About Us | Sorrel Coffee Co." },
+      { property: "og:title", content: "About Us | A&D Coffee Co." },
       {
         property: "og:description",
         content: "A small cold brew bar built on patience.",
@@ -42,7 +42,7 @@ function AboutPage() {
           </>
         }
       >
-        Sorrel began with one cold brew recipe and a borrowed kitchen. The recipe has barely changed.
+        A&D began with one cold brew recipe and a borrowed kitchen. The recipe has barely changed.
         The room is a little bigger now.
       </PageIntro>
 

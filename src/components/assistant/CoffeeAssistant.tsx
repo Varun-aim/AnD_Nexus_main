@@ -13,7 +13,7 @@ type Message = { id: number; from: "guest"; text: string } | { id: number; from:
 const WELCOME: Message = {
   id: 0,
   from: "guide",
-  reply: { text: "Hello, I am the Sorrel coffee guide. Tell me what you feel like and I will point you to a drink." },
+  reply: { text: "Hello, I am the A&D coffee guide. Tell me what you feel like and I will point you to a drink." },
 };
 
 export function CoffeeAssistant() {

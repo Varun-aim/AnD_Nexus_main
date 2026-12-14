@@ -12,12 +12,12 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/blends")({
   head: () => ({
     meta: [
-      { title: "Our Blends | Sorrel Coffee Co." },
+      { title: "Our Blends | A&D Coffee Co." },
       {
         name: "description",
         content: "Three roasts behind every drink we pour: a house cold brew blend, a Coorg single estate and a light pour-over roast.",
       },
-      { property: "og:title", content: "Our Blends | Sorrel Coffee Co." },
+      { property: "og:title", content: "Our Blends | A&D Coffee Co." },
       {
         property: "og:description",
         content: "Meet the three roasts behind every drink we pour.",
