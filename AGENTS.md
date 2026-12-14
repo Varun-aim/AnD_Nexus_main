@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site content (brand, menu, prices, hours, testimonials, blends) lives in `src/data/*`; cart, menu filter, booking and assistant rules are pure functions in `src/lib/*` with tests in `src/test/`. Why: placeholder content and rules can be swapped for a backend without touching components.
+- Colours come from the brand tokens in `src/styles.css` (olive, cream, caramel, espresso, sage, ivory, stone); never pure black or raw colour classes. Why: the brief forbids pure black and generic palettes.
+- Hero layers nest pointer parallax (GSAP, outer) > scroll (GSAP) > entrance (CSS) > idle drift (CSS), one transform per element. Why: stacked transforms on one element override each other.
+- Images are CDN asset pointers under `src/assets/**.asset.json`; below-the-fold images are lazy with width/height set.
