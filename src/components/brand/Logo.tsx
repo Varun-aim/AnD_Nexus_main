@@ -29,7 +29,7 @@ export function Logo({ className, tone = "light" }: { className?: string; tone?:
             tone === "light" ? "text-ivory" : "text-espresso",
           )}
         >
-          {"\n"}
+          A&amp;D
         </span>
         <span
           className={cn(
